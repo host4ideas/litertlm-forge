@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright 2026 LocalWarmEdge contributors
+
 """Command-line interface for LiteRT-LM Forge."""
 
 from __future__ import annotations

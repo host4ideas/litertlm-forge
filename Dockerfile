@@ -3,7 +3,7 @@ FROM python:3.11-slim
 
 LABEL org.opencontainers.image.title="litertlm-forge"
 LABEL org.opencontainers.image.description="Convert Hugging Face / PyTorch models to LiteRT-LM .litertlm bundles"
-LABEL org.opencontainers.image.licenses="Apache-2.0"
+LABEL org.opencontainers.image.licenses="AGPL-3.0-only"
 LABEL org.opencontainers.image.source="https://github.com/host4ideas/litertlm-forge"
 
 ENV PYTHONDONTWRITEBYTECODE=1 \

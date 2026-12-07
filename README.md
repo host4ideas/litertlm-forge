@@ -9,7 +9,7 @@ A small, scriptable CLI for converting transformer models into
 Android, iOS, macOS, Windows and Linux.
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-Apache--2.0-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-green.svg)](LICENSE)
 [![Docker](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)](Dockerfile)
 [![LiteRT-LM](https://img.shields.io/badge/runtime-LiteRT--LM-FF8A3D)](https://github.com/google-ai-edge/LiteRT-LM)
 
@@ -413,7 +413,11 @@ is optional for unit tests.
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+GNU Affero General Public License v3.0 (**AGPL-3.0-only**). See [LICENSE](LICENSE)
+and the [license-change notice](LICENSE-CHANGE.md).
+
+If you run a modified version as a network service, the AGPL requires you to offer
+the corresponding source to its users.
 
 Forge is an independent helper around Google's LiteRT/LiteRT-LM tooling. LiteRT,
 LiteRT-LM and model weights remain subject to their own licenses.

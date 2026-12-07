@@ -8,14 +8,14 @@ version = "0.1.0"
 description = "Build LiteRT-LM .litertlm bundles from Hugging Face or local PyTorch models"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Apache-2.0" }
+license = { text = "AGPL-3.0-only" }
 authors = [{ name = "LocalWarmEdge contributors" }]
 keywords = ["litert", "litert-lm", "llm", "android", "on-device", "conversion"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
   "Intended Audience :: Developers",
-  "License :: OSI Approved :: Apache Software License",
+  "License :: OSI Approved :: GNU Affero General Public License v3",
   "Operating System :: POSIX :: Linux",
   "Operating System :: MacOS",
   "Programming Language :: Python :: 3",

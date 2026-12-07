@@ -71,6 +71,17 @@ cd litertlm-forge
 docker build -t litertlm-forge .
 ```
 
+The image is large because it contains PyTorch and the LiteRT converter. For a
+reproducible build, pin the three upstream packages:
+
+```bash
+docker build \
+  --build-arg LITERT_TORCH_VERSION=0.10.0 \
+  --build-arg LITERT_LM_BUILDER_VERSION=0.20.1 \
+  --build-arg LITERT_LM_VERSION=0.20.1 \
+  -t litertlm-forge .
+```
+
 Convert an open model:
 
 ```bash

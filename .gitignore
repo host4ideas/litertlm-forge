@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+out/
+.forge-work/
+*.litertlm
+*.part
+.env
+.DS_Store

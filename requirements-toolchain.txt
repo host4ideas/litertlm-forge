@@ -1,0 +1,15 @@
+# Heavy conversion toolchain.
+#
+# The CLI itself has small dependencies (see pyproject.toml). These packages
+# do the actual PyTorch -> LiteRT export, container build and runtime test.
+#
+# Pin these versions in production for reproducibility. A tested combination
+# is recorded in the localwarmedge-model.json manifest produced by the CLI.
+#
+# Official docs:
+#   https://ai.google.dev/edge/litert/conversion/pytorch/genai
+#   https://developers.google.com/edge/litert-lm/file_builder
+#
+litert-torch
+litert-lm-builder
+litert-lm
